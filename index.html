@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Circular World — Boutique Circular Living Ecosystems</title>
+<meta name="description" content="Circular World redevelops undervalued buildings in green, well-connected towns around overheated cities into circular living ecosystems — partner-driven, asset-backed, AI/data-powered." />
+<meta name="theme-color" content="#0F2537" />
+
+<!-- Open Graph / social preview -->
+<meta property="og:title" content="Circular World — Boutique Circular Living Ecosystems" />
+<meta property="og:description" content="Partner-driven · Asset-backed · AI/data execution. Leading the transition to a circular and social economy." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.circularworld.eu" />
+
+<style>
+  /* ============ EASY-TO-EDIT BRAND SETTINGS ============ */
+  :root{
+    --navy:#0F2537;        /* dark background        */
+    --navy-2:#132E44;      /* card on dark           */
+    --teal:#00E5BD;        /* primary accent         */
+    --green:#1B6B3A;       /* secondary accent       */
+    --ink:#1B2733;         /* body text on light     */
+    --muted:#5B6B7A;       /* secondary text         */
+    --line:#E4E9EF;        /* hairlines              */
+    --bg:#FFFFFF;          /* light section bg       */
+    --bg-soft:#F5F8FA;     /* alt light section      */
+    --maxw:1120px;
+    --radius:16px;
+  }
+  /* 👉 CHANGE YOUR MEETING LINK HERE (and the two buttons will update) */
+  /* Replace the href="https://YOUR-MEETING-LINK" occurrences below.   */
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  h1,h2,h3{line-height:1.15;letter-spacing:-0.01em}
+  h2{font-size:clamp(1.7rem,3.4vw,2.6rem);font-weight:800;margin-bottom:.4em}
+  .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+  .lead{font-size:1.12rem;color:var(--muted);max-width:60ch}
+  section{padding:88px 0}
+  .center{text-align:center}
+  .center .lead{margin-left:auto;margin-right:auto}
+
+  /* buttons */
+  .btn{display:inline-block;font-weight:700;padding:14px 26px;border-radius:999px;transition:.15s;cursor:pointer;border:2px solid transparent}
+  .btn-primary{background:var(--teal);color:#04241f}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,229,189,.28)}
+  .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+  .btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+  .btn-dark{background:var(--navy);color:#fff}
+  .btn-dark:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(15,37,55,.25)}
+
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(15,37,55,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;letter-spacing:.02em}
+  .brand .dot{width:26px;height:26px;border-radius:50%;background:conic-gradient(from 210deg,var(--teal),var(--green),var(--teal));box-shadow:0 0 0 3px rgba(0,229,189,.15)}
+  .nav-links{display:flex;align-items:center;gap:28px}
+  .nav-links a{color:#cdd8e2;font-size:.94rem;font-weight:600}
+  .nav-links a:hover{color:#fff}
+  .nav-cta{background:var(--teal);color:#04241f !important;padding:9px 18px;border-radius:999px}
+  .burger{display:none;background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer}
+
+  /* hero */
+  .hero{background:radial-gradient(1200px 600px at 80% -10%,rgba(0,229,189,.16),transparent 60%),linear-gradient(180deg,#0F2537,#0C1D2C);color:#fff;padding:96px 0 104px}
+  .hero .tag{color:var(--teal);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem}
+  .hero h1{font-size:clamp(2.3rem,5.2vw,4rem);font-weight:800;margin:.35em 0 .5em;max-width:16ch}
+  .hero p{font-size:1.2rem;color:#c4d2de;max-width:60ch;margin-bottom:2rem}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero .sub{margin-top:2.6rem;display:flex;gap:34px;flex-wrap:wrap;color:#9db1c2;font-size:.9rem}
+  .hero .sub b{color:#fff;font-size:1.35rem;display:block;font-weight:800}
+
+  /* generic grid + cards */
+  .grid{display:grid;gap:22px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .card h3{font-size:1.15rem;margin-bottom:.4em}
+  .card p{color:var(--muted);font-size:.98rem}
+  .num{font-weight:800;color:var(--green);font-size:2rem;line-height:1}
+  .soft{background:var(--bg-soft)}
+
+  /* margin drivers list */
+  .drivers{display:grid;gap:14px}
+  .driver{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+  .driver .big{font-weight:800;color:var(--teal);font-size:1.15rem;text-align:center;background:var(--navy);border-radius:10px;padding:12px 6px;line-height:1.1}
+  .driver h4{font-size:1.02rem;margin-bottom:2px}
+  .driver p{color:var(--muted);font-size:.92rem}
+
+  /* stat band */
+  .band{background:var(--navy);color:#fff}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+  .stats .s b{display:block;font-size:2.1rem;font-weight:800;color:var(--teal)}
+  .stats .s span{color:#9db1c2;font-size:.9rem}
+
+  /* roadmap timeline */
+  .timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+  .tl{background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:12px;padding:20px}
+  .tl .yr{font-weight:800;color:var(--green)}
+  .tl p{font-size:.9rem;color:var(--muted);margin-top:6px}
+
+  /* investors / cta band */
+  .cta-band{background:linear-gradient(120deg,#0F2537,#154a37);color:#fff;border-radius:24px;padding:56px;text-align:center}
+  .cta-band h2{color:#fff}
+  .cta-band p{color:#cfe0d8;max-width:62ch;margin:0 auto 1.8rem}
+  .pill{display:inline-flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:0 0 1.6rem}
+  .pill span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#dfeef0;padding:7px 14px;border-radius:999px;font-size:.85rem}
+
+  /* footer */
+  footer{background:#0C1D2C;color:#9db1c2;padding:56px 0 30px}
+  footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+  footer h4{color:#fff;font-size:.95rem;margin-bottom:12px}
+  footer a{display:block;color:#9db1c2;padding:4px 0}
+  footer a:hover{color:var(--teal)}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:34px;padding-top:20px;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  /* responsive */
+  @media(max-width:860px){
+    .g3,.stats,.timeline{grid-template-columns:1fr 1fr}
+    footer .cols{grid-template-columns:1fr}
+    .cta-band{padding:36px 22px}
+  }
+  @media(max-width:640px){
+    .nav-links{display:none}
+    .burger{display:block}
+    .nav-links.open{display:flex;position:absolute;top:66px;left:0;right:0;flex-direction:column;background:var(--navy);padding:18px 24px;gap:16px;border-bottom:1px solid rgba(255,255,255,.1)}
+    .g3,.g2,.stats,.timeline,.driver{grid-template-columns:1fr}
+    .driver{grid-template-columns:56px 1fr}
+    section{padding:60px 0}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="dot"></span> CIRCULAR WORLD</a>
+    <nav class="nav-links" id="menu">
+      <a href="#opportunity">Opportunity</a>
+      <a href="#solution">Solution</a>
+      <a href="#why">Why we win</a>
+      <a href="#traction">Traction</a>
+      <a href="#roadmap">Roadmap</a>
+      <a class="nav-cta" href="https://YOUR-MEETING-LINK" target="_blank" rel="noopener">Book a meeting</a>
+    </nav>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" style="padding-top:64px">
+  <div class="wrap">
+    <p class="tag">Partner-driven · Asset-backed · AI / data execution</p>
+    <h1>Boutique circular living ecosystems.</h1>
+    <p>We turn undervalued buildings in green, well-connected towns around overheated cities into vibrant, circular living ecosystems — profitably, and at scale.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://YOUR-MEETING-LINK" target="_blank" rel="noopener">Book a meeting</a>
+      <a class="btn btn-ghost" href="#solution">See how it works</a>
+    </div>
+    <div class="sub">
+      <div><b>Renovate</b> not demolish</div>
+      <div><b>Compact</b> affordable homes</div>
+      <div><b>Circular</b> reused materials</div>
+      <div><b>Social</b> shared services</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OPPORTUNITY ================= -->
+<section id="opportunity">
+  <div class="wrap center">
+    <p class="eyebrow">The opportunity</p>
+    <h2>Europe has to renovate — and today it doesn't scale.</h2>
+    <p class="lead">Millions of valuable buildings and materials are being lost to demolition, while demand for compact, affordable, characterful homes near cities keeps rising. Redevelopment models exist — but they're run as one-off projects, not as an integrated, repeatable ecosystem.</p>
+  </div>
+  <div class="wrap" style="margin-top:40px">
+    <div class="grid g3">
+      <div class="card soft"><div class="num">~€275B</div><h3>EU renovation market / year</h3><p>A vast, structurally growing wave of buildings that must be upgraded by 2050.<sup>*</sup></p></div>
+      <div class="card soft"><div class="num">~€8B</div><h3>Belgian market / year</h3><p>Our beachhead — starting in the green towns around overheated Ghent.<sup>*</sup></p></div>
+      <div class="card soft"><div class="num">~30K</div><h3>Vacant oversized units in Flanders</h3><p>Undervalued, well-connected buildings ready to become living ecosystems.<sup>*</sup></p></div>
+    </div>
+    <p style="color:var(--muted);font-size:.8rem;margin-top:14px"><sup>*</sup> Indicative market estimates — sources available on request.</p>
+  </div>
+</section>
+
+<!-- ================= SOLUTION ================= -->
+<section id="solution" class="soft">
+  <div class="wrap center">
+    <p class="eyebrow">Our solution</p>
+    <h2>An AI / data-powered circular ecosystem</h2>
+    <p class="lead">We start from existing buildings and redevelop them into multi-unit homes with shared services — run through a standardised, AI-powered Shared Service Center that makes small projects fast, efficient, profitable and repeatable.</p>
+  </div>
+  <div class="wrap" style="margin-top:40px">
+    <div class="grid g3">
+      <div class="card"><h3>🏡 Compact homes + services</h3><p>Several compact, Scandi-style units per building, plus ground-floor hospitality and sharing services — more value from every m².</p></div>
+      <div class="card"><h3>♻️ Circular by design</h3><p>Reused and reclaimed materials, LiDAR/BIM material passports and just-in-time circular sourcing across a network of buildings.</p></div>
+      <div class="card"><h3>🤖 AI Shared Service Center</h3><p>Standardised intake, permitting, procurement and reporting — processes are replicated, not rebuilt, so each project gets faster and cheaper.</p></div>
+      <div class="card"><h3>🤝 Ecosystem of frontrunners</h3><p>Finance, design, construction and tech partners plugged into one repeatable model — including our banking partner Belfius.</p></div>
+      <div class="card"><h3>🌳 Greener neighbourhoods</h3><p>De-paving, shared mobility and food-forest elements turn parking and grey space into green, social value.</p></div>
+      <div class="card"><h3>📈 Built to scale</h3><p>A minimum of ~4 buildings per year per region creates the circular flows that unlock cost, speed and margin.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY WE WIN ================= -->
+<section id="why">
+  <div class="wrap center">
+    <p class="eyebrow">Why we win</p>
+    <h2>Five compounding margin drivers</h2>
+    <p class="lead">Each driver amplifies the next. Together they create an advantage no single-project developer can replicate.</p>
+  </div>
+  <div class="wrap" style="margin-top:40px">
+    <div class="drivers">
+      <div class="driver"><div class="big">~20%</div><div><h4>Buy below city price</h4><p>Acquire undervalued, well-connected character buildings near overheated cities.</p></div></div>
+      <div class="driver"><div class="big">2×</div><div><h4>Double the rental yield / m²</h4><p>Compact, well-designed units target roughly double the rent per m² of the original layout.</p></div></div>
+      <div class="driver"><div class="big">−30%</div><div><h4>Lower material cost</h4><p>Reclaimed materials at a fraction of new cost, via just-in-time circular sourcing and a partner network.</p></div></div>
+      <div class="driver"><div class="big">3×</div><div><h4>Stacked income layers</h4><p>Rent + ground-floor hospitality + sharing services — multiple profit centres per building.</p></div></div>
+      <div class="driver"><div class="big">−30%</div><div><h4>Lower overhead</h4><p>Standardised, AI-enabled execution — the Shared Service Center replaces one-off project overhead.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRACTION BAND ================= -->
+<section id="traction" class="band">
+  <div class="wrap center">
+    <p class="eyebrow" style="color:var(--teal)">Traction</p>
+    <h2 style="color:#fff">This is not a concept. Momentum is real.</h2>
+  </div>
+  <div class="wrap" style="margin-top:40px">
+    <div class="stats">
+      <div class="s"><b>€553K</b><span>Own capital invested<br>(€253K cash + €300K in-kind)</span></div>
+      <div class="s"><b>1 + 3</b><span>Pilot secured + pipeline<br>Wetteren · 7 homes + café</span></div>
+      <div class="s"><b>8+</b><span>Active ecosystem partners</span></div>
+      <div class="s"><b>4 / yr</b><span>Target scale velocity per region</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROADMAP ================= -->
+<section id="roadmap" class="soft">
+  <div class="wrap center">
+    <p class="eyebrow">Roadmap</p>
+    <h2>From pilot to EU scale</h2>
+  </div>
+  <div class="wrap" style="margin-top:40px">
+    <div class="timeline">
+      <div class="tl"><div class="yr">2021–25</div><p>Ecosystem developed &amp; tested; pilot secured.</p></div>
+      <div class="tl"><div class="yr">2025</div><p>Launch the AI Shared Service Center &amp; prepare to scale.</p></div>
+      <div class="tl"><div class="yr">2026–28</div><p>Scale ~4 / year in the Ghent region; pilots in NL &amp; FR.</p></div>
+      <div class="tl"><div class="yr">2029–30</div><p>Plug into key EU markets via franchising.</p></div>
+      <div class="tl"><div class="yr">2031+</div><p>Global scaling initiatives.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INVESTORS / CTA ================= -->
+<section id="investors">
+  <div class="wrap">
+    <div class="cta-band">
+      <p class="eyebrow" style="color:var(--teal)">For investors &amp; partners</p>
+      <h2>An asset-backed way to fund the circular transition</h2>
+      <p>Our model is built on a deliberately conservative, worst-case basis — asset-backed by real estate and powered by a scalable AI platform. We're building a green, interconnected circular region, in symbiosis with our ecosystem.</p>
+      <div class="pill">
+        <span>Asset-backed</span><span>Conservative / worst-case modelled</span><span>Bank-financed (Belfius)</span><span>Recurring services layer</span>
+      </div>
+      <a class="btn btn-primary" href="https://YOUR-MEETING-LINK" target="_blank" rel="noopener">Book a meeting</a>
+      &nbsp;
+      <a class="btn btn-ghost" href="mailto:filip.deprins@gmail.com?subject=Circular%20World%20—%20investor%20deck">Request the investor deck</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brand" style="margin-bottom:12px"><span class="dot"></span> CIRCULAR WORLD</div>
+        <p style="max-width:38ch">On a mission to lead the transition to a circular and social economy — one building, one neighbourhood at a time.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="#opportunity">Opportunity</a>
+        <a href="#solution">Solution</a>
+        <a href="#why">Why we win</a>
+        <a href="#roadmap">Roadmap</a>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <a href="https://YOUR-MEETING-LINK" target="_blank" rel="noopener">Book a meeting →</a>
+        <a href="mailto:filip.deprins@gmail.com">filip.deprins@gmail.com</a>
+        <a href="https://www.circularworld.eu">www.circularworld.eu</a>
+        <span style="display:block;padding-top:4px">Ghent region, Belgium</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Circular World. All rights reserved.</span>
+      <span>Boutique Circular Living Ecosystems</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // close mobile menu when a link is tapped
+  document.querySelectorAll('#menu a').forEach(function(a){
+    a.addEventListener('click',function(){document.getElementById('menu').classList.remove('open');});
+  });
+</script>
+</body>
+</html>
